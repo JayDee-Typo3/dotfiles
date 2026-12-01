@@ -217,7 +217,7 @@ alt-shift-l = ['join-with right', 'mode main']
 # Pin apps to workspaces (workspaces resolve to monitors above).
 #   ws1 -> Built-in:                       Outlook, Teams, WezTerm
 #   ws2 -> ROG (home) / LG HDR 4K (work):  PhpStorm
-#   ws3 -> XB271HU (home):                 Arc, Chrome
+#   ws3 -> XB271HU (home):                 Arc, Chrome, Dia
 [[on-window-detected]]
 if.app-id = 'com.jetbrains.PhpStorm'
 run = ['move-node-to-workspace 2']
@@ -240,6 +240,10 @@ run = ['move-node-to-workspace 3']
 
 [[on-window-detected]]
 if.app-id = 'com.google.Chrome'
+run = ['move-node-to-workspace 3']
+
+[[on-window-detected]]
+if.app-id = 'company.thebrowser.dia'
 run = ['move-node-to-workspace 3']
 
 #  Window detection
@@ -304,7 +308,11 @@ if.app-id = 'com.tdesktop.Telegram'
 run = ['layout floating']
 
 [[on-window-detected]]
-if.app-id = 'com.docker.*'
+if.app-id = 'com.docker.docker'
+run = ['layout floating']
+
+[[on-window-detected]]
+if.app-id = 'com.electron.dockerdesktop'
 run = ['layout floating']
 
 [[on-window-detected]]
@@ -335,3 +343,14 @@ run = ['layout floating']
 if.app-id = 'com.sequel-ace.sequel-ace'
 run = ['layout floating']
 
+[[on-window-detected]]
+if.app-id = 'net.whatsapp.WhatsApp'
+run = ['layout floating']
+
+[[on-window-detected]]
+if.app-id = 'com.anthropic.claudefordesktop'
+run = ['layout floating']
+
+[[on-window-detected]]
+if.app-id = 'com.spotify.client'
+run = ['layout floating']
